@@ -1,0 +1,729 @@
+* {
+  padding: 0px;
+  margin: 0px;
+}
+#header_top {
+  background-color: #3275db;
+  padding-top: 2px;
+}
+#header_alignment {
+  display: flex;
+  justify-content: center;
+  padding: 10px;
+  font-size: 15px;
+}
+.header_content {
+  color: white;
+  margin-left: 35px;
+}
+.topbar_Register {
+  margin-left: 5px;
+}
+i.fa-facebook,
+i.fa-instagram,
+i.fa-behance,
+i.fa-linkedin,
+i.fa-youtube {
+  margin-left: 7px;
+}
+#divider {
+  display: inline-block;
+  vertical-align: bottom;
+  margin-right: 8px;
+  width: 2px;
+  height: 14px;
+  background-color: #9a9a9a;
+}
+#bg_img {
+  background-image:
+    linear-gradient(rgb(147, 165, 254), rgb(147, 165, 254)),
+    url(Image/nav/background_image.jpg);
+  background-blend-mode: multiply;
+  background-size: cover;
+  background-attachment: fixed;
+  font-family: "Montserrat", sans-serif;
+  padding-bottom: 10px;
+}
+#bg_img_navbar {
+  display: flex;
+  justify-content: center;
+}
+#navbar {
+  display: flex;
+  color: white;
+}
+#navbar h6 {
+  margin-left: 45px;
+  margin-top: 30px;
+  font-size: medium;
+  cursor: pointer;
+}
+#nav_divider {
+  display: inline-block;
+  vertical-align: bottom;
+  margin-left: 15px;
+  width: 1px;
+  height: 20px;
+  background-color: #9a9a9a;
+  margin-top: 30px;
+}
+.heart {
+  margin-left: 25px;
+  margin-top: 27px;
+  padding: 4px;
+  font-size: x-large;
+  cursor: pointer;
+}
+
+#nav_searchbar {
+  margin-left: 25px;
+  margin-top: 27px;
+  padding: 4px;
+  font-size: x-large;
+  cursor: pointer;
+}
+#logo {
+  padding: 0px;
+  margin: 0px;
+}
+#logo img {
+  width: 200px;
+}
+#content {
+  text-align: center;
+  color: white;
+  padding: 100px 20px;
+}
+#content h1 {
+  margin: 0;
+  color: #fff;
+  font-size: 57px;
+  overflow: hidden;
+}
+#highlight {
+  color: #00cbff;
+}
+#content p {
+  font-size: 28px;
+  color: #fff;
+  margin-top: 2%;
+}
+#content input {
+  margin-top: 20px;
+  border: none;
+  outline: none;
+  border-radius: 5px;
+}
+input[type="text"] {
+  border: 1px solid #fff;
+  border-radius: 5px;
+  width: 450px;
+  max-width: 90%;
+  padding: 20px;
+}
+#search_bar {
+  margin-left: -35px;
+  right: 30px;
+  top: 20%;
+  transform: translateY(5%);
+  color: #ccc;
+  cursor: pointer;
+}
+#search_bar:hover{
+  color:black;
+}
+#img_logos {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  margin-top: 10px;
+  margin-bottom: -40px;
+}
+.img{
+  display: block;
+  max-width: 100%;
+  height: auto;
+  margin-left: 50px;
+}
+#Works_section{
+  padding-top: 20px;
+  text-align: center;
+  align-items: center;
+}
+.heading{
+  font-size:300%;
+  color:#273044;
+  margin-bottom: 40px;
+}
+#Works_section img{
+  width:200px;
+  margin: -20px;
+  padding-left: 15%;
+}
+#work_card{
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  padding: 60px 40px;
+  justify-content: center;
+  margin-top: 60px;
+  gap: 30px;
+}
+.skills_card{
+  border-radius: 20px ;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  padding:25px;
+  text-align: center;
+  transition: transform 0.2s, box-shadow 0.2s;
+  background-color: #fff;
+}
+.skills_card:hover{
+   transform: translateY(-10px);
+}
+.skills_card img {
+  width: 100px;
+  height: 100px;
+}
+.skills_card h3{
+  color:#273044;
+  margin-top: 10px;
+}
+
+#courses_section{
+  margin-top:40px;
+  text-align: center;
+  align-items: center;
+}
+.course_card_container {
+  width: 90%;
+  margin: auto;
+}
+
+.course_card {
+  display: flex;
+  overflow-x: auto;
+  padding: 10px;
+  gap: 15px;
+}
+
+.card_content {
+  background-color: #fdfcfc;
+  border: 1px solid #b8b7b7;
+  border-radius: 10px;
+  width: 270px;
+  height: auto;
+  flex-shrink: 0;
+  display: flex;
+  flex-direction: column;
+  padding: 0;
+  overflow: hidden;
+  overflow-x: hidden;
+}
+
+.card_content img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  border-top-left-radius: 10px;
+  border-top-right-radius: 10px;
+}
+.card_content:hover img {
+  transform: scale(1.1);
+  transition: transform 0.3s ease;
+}
+.title {
+  color: #c2c2c2;
+  font-size: 14px;
+  padding-left: 20px;
+  margin: 10px 0 0;
+}
+
+.description {
+  color: #000;
+  font-size: 18px;
+  padding-left: 20px;
+  margin: 0;
+  cursor: pointer;
+}
+.description:hover {
+  color: #385bce;
+}
+
+hr {
+  border: none;
+  border-top: 1px solid #e0e0e0;
+  margin: 10px 20px;
+}
+
+.price_container {
+  display: flex;
+  float: right;
+  justify-content: space-between;
+  align-items: baseline;
+  margin: 0 170px;
+  flex-direction: column;
+}
+
+.old_price {
+  color: #aaaaaa;
+  text-decoration: line-through;
+  font-size: 14px;
+}
+
+.price_value {
+  color: #000;
+  font-weight: 500;
+  font-size: 16px;
+  margin-top: 2px;
+}
+
+.month {
+  color: #737986;
+  display: flex;
+  align-items: center;
+  margin: 0 20px 20px;
+  margin-top: -30px;
+}
+
+.course_card::-webkit-scrollbar {
+  display: none;
+}
+
+.course_card {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+.internship_card_container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+  padding: 20px;
+}
+
+.internship_card {
+  background: #fff;
+  border-radius: 20px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  width: 23%;
+  text-align: center;
+  margin: 10px;
+  overflow: hidden;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+.internship_card:hover {
+  transform: scale(1.05);
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+}
+.internship_header_img {
+  background: url("Image/Internship_Image/background.jpg");
+  border-top-left-radius: 20px;
+  border-top-right-radius: 20px;
+  background-position: center center;
+  background-size: cover;
+}
+.internship_content_header {
+  padding: 10px;
+  width: 60%;
+  color: white;
+}
+.internship_content_heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  text-align: left;
+}
+
+.internship_content_heading h2 {
+  margin: 0;
+  margin-bottom: -10%;
+  font-size: 1.5em;
+}
+
+.small_image {
+  width: 40%;
+  height: auto;
+  margin-left: 30%;
+}
+
+.small_hr {
+  width: 85%;
+  margin-left: 2%;
+}
+
+.institute_name {
+  margin-left: -30%;
+  font-size: 0.9em;
+  color: #ffffff;
+  text-align: left;
+}
+span.internship_description {
+  display: flex;
+  margin-right: 20%;
+  margin-left: 8%;
+  margin-top: 14%;
+  margin-bottom: -10%;
+}
+
+span.internship_description i {
+  margin-top: 0;
+  width: 24px;
+  height: 24px;
+  align-items: center;
+  display: flex;
+  justify-content: center;
+  color: #042d89;
+  background-color: #f0f7f4;
+  border-radius: 50%;
+}
+
+span.internship_description p {
+  margin-left: 3%;
+  margin-top: 0;
+}
+
+span.internship_description h6 {
+  margin-left: 3%;
+  color: #88928e;
+  background-color: #f0f7f4;
+  padding: 1%;
+  margin-top: 0;
+  vertical-align: middle;
+}
+
+button.internship_description_button {
+  margin-top: 15%;
+  padding: 2%;
+  margin-bottom: 4%;
+  border-radius: 3px;
+  width: 40%;
+  color: white;
+  border: none;
+  background-color: #326ec9;
+  cursor: pointer;
+}
+button.internship_description_button:hover {
+  background-color: #042d89;
+  transition: 0.8s;
+}
+.internship_card_button {
+  text-align: center;
+}
+
+.internship_button {
+  padding: 0.8% 2% 0.8% 2%;
+  font-size: 19px;
+  border: none;
+  background-color: #326ec9;
+  color: #fff;
+  cursor: pointer;
+  border-radius: 5px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+}
+.internship_button:hover {
+  background-color: #042d89;
+  transition: 0.8s;
+}
+
+div.footer_image {
+  background-image: linear-gradient(rgb(21, 76, 195), rgb(21, 76, 195)),
+    url("Image/footer/background.jpeg");
+  background-blend-mode: multiply;
+  background-size: cover;
+  background-attachment: fixed;
+  height: 100%;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+div.footer_image h2 {
+  color: #fff;
+  font-size: 270%;
+  margin-top: 5%;
+  text-align: center;
+}
+div.footer_image h2 span {
+  color: #4f78f8;
+}
+div.footer_image img {
+  width: 95%;
+  height: auto;
+  margin-top: 20px;
+  display: block;
+}
+
+footer {
+  background-color: rgb(4, 45, 137);
+}
+div.company_info {
+  padding-top: 7%;
+  color: white;
+  display: flex;
+}
+div.about_us {
+  width: 28%;
+  height: 40%;
+}
+div.about_us h3 {
+  margin-bottom: 5%;
+  margin-left: 18%;
+}
+div.about_us p {
+  margin-left: 18%;
+}
+div.page {
+  width: 22%;
+  height: 40%;
+  margin-left: 3%;
+}
+div.page h3 {
+  padding-left: 10px;
+  margin-bottom: 2%;
+}
+.column-list {
+  list-style-type: disc;
+  padding-left: 25px;
+}
+.column-list li {
+  padding: 2% 0;
+  color: white;
+}
+.column-list a {
+  text-decoration: none;
+  color: white;
+}
+.column-list a:hover {
+  color: #0d5fed;
+}
+div.contact {
+  width: 26%;
+  height: 40%;
+}
+div.contact h3 {
+  margin-bottom: 6%;
+  margin-left:-14%;
+}
+div.contact ul {
+  list-style: none;
+}
+div.contact ul li {
+  display: flex;
+  margin-left: -13%;
+  margin-bottom: 5%;
+}
+div.contact ul li i {
+  color: rgb(37, 117, 237);
+}
+div.contact ul li a {
+  color: #fff;
+  text-decoration: none;
+}
+div.contact ul li a:hover {
+  color: #0d5fed;
+}
+div.contact ul li p {
+  padding-left: 5%;
+  margin-top: -0.5%;
+}
+.footer_copyright {
+  max-width: 1200px;
+  margin: 0 auto;
+  margin-top: 4%;
+  padding-bottom: 2%;
+}
+
+.footer_copyright .text-center {
+  margin-bottom: 10px;
+  font-size: 14px;
+  color: #ffffff;
+  text-align: center;
+}
+
+.footer_copyright a {
+  color: #ffffff;
+}
+.footer_copyright a:hover {
+  color: #0d5fed;
+  transition: 1s;
+}
+
+.social-icons {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  text-align: right;
+}
+
+.social-icons li {
+  display: inline-block;
+  margin: 0 10px;
+}
+.social-icon {
+  font-size: 18px;
+  color: #666;
+}
+
+.social-icon:hover {
+  color: #2575ed;
+}
+
+/* =========================================
+   RESPONSIVE MEDIA QUERIES (TABLETS & MOBILE)
+   ========================================= */
+
+/* Tablets & Small Laptops */
+@media (max-width: 992px) {
+  .internship_card {
+    width: 45%; 
+  }
+}
+
+/* Mobile Devices */
+@media (max-width: 768px) {
+  
+  /* --- Topbar Fixes --- */
+  #header_alignment {
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    padding: 15px 5px;
+  }
+  .header_content {
+    margin-left: 0;
+    text-align: center;
+    font-size: 13px;
+  }
+  #divider, #nav_divider {
+    display: none; 
+  }
+
+  /* --- Navbar Fixes --- */
+  #bg_img_navbar {
+    flex-direction: column;
+    align-items: center;
+    padding-top: 20px;
+  }
+  #logo img {
+    width: 150px; 
+  }
+  #navbar {
+    flex-wrap: wrap; 
+    justify-content: center;
+    gap: 15px;
+    margin-top: 15px;
+  }
+  #navbar h6 {
+    margin: 0px; 
+    font-size: 14px;
+  }
+  .heart, #nav_searchbar {
+    margin: 0px;
+    padding: 0px;
+    font-size: 18px;
+  }
+
+  /* --- Hero Section & Search Input Fixes --- */
+  #content {
+    padding: 50px 20px;
+  }
+  #content h1 {
+    font-size: 35px;
+  }
+  #content p {
+    font-size: 18px;
+  }
+  input[type="text"] {
+    width: 100%;
+    padding: 15px;
+  }
+  #search_bar {
+    display: none; 
+  }
+  
+  .img {
+    margin-left: 10px;
+    margin-bottom: 15px;
+  }
+
+  /* --- How it Works / Image Inline Style Override --- */
+  .heading {
+    font-size: 200%;
+  }
+  #work_card {
+    padding: 20px;
+  }
+  #Works_section img {
+    margin-left: 0 !important;
+    padding-left: 0 !important;
+    width: 80% !important;
+    margin: 20px auto !important;
+    display: block;
+  }
+
+  /* --- Courses --- */
+  .price_container {
+    margin: 0 20px; 
+  }
+
+  /* --- Internship Cards --- */
+  .internship_card {
+    width: 100%; 
+    margin: 10px 0;
+  }
+  .internship_content_header {
+    width: 100%;
+  }
+  
+  /* --- Footer Fixes --- */
+  div.company_info {
+    flex-direction: column;
+    padding: 20px;
+  }
+  div.about_us, 
+  div.page, 
+  div.contact {
+    width: 100%;
+    height: auto;
+    margin: 0 0 30px 0;
+    text-align: center;
+  }
+  div.about_us h3, 
+  div.about_us p, 
+  div.contact h3,
+  div.page h3 {
+    margin-left: 0; 
+    padding-left: 0;
+  }
+  .column-list {
+    padding-left: 0;
+    list-style-type: none;
+  }
+  div.contact ul {
+    padding: 0;
+  }
+  div.contact ul li {
+    margin-left: 0;
+    justify-content: center; 
+    margin-bottom: 15px;
+  }
+  div.contact ul li p {
+    padding-left: 10px;
+    text-align: left;
+  }
+  
+  /* Footer Copyright Mobile Adjustments */
+  div.footer_image h2 {
+    font-size: 180%;
+  }
+  .footer_copyright {
+    padding: 10px 20px;
+  }
+  .social-icons {
+    text-align: center;
+    margin-top: 15px;
+  }
+}
